@@ -1,0 +1,6 @@
+{
+  "name": "Interconnected Link Web - Programmatic SEO Directory",
+  "description": "An interconnected internal link web architecture for programmatic SEO (pSEO) with hierarchical breadcrumbs, geographic proximity engine, category matrix system, and sitemap indexing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
